@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Will You Be My Valentine?</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffb6c1, #ffe4e1);
+      font-family: 'Georgia', serif;
+      color: #7a1f3d;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 40px;
+      border-radius: 20px;
+      max-width: 720px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.6em;
+    }
+
+    .hearts {
+      font-size: 1.8em;
+      margin: 15px 0;
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.8;
+    }
+
+    .buttons {
+      margin-top: 30px;
+    }
+
+    button {
+      font-size: 1.1em;
+      padding: 12px 30px;
+      margin: 10px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .yes {
+      background-color: #ff5c8a;
+      color: white;
+    }
+
+    .no {
+      background-color: #ccc;
+      color: #555;
+    }
+
+    .response {
+      margin-top: 25px;
+      font-size: 1.4em;
+      font-weight: bold;
+    }
+
+    .signature {
+      margin-top: 35px;
+      font-weight: bold;
+      font-size: 1.3em;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="hearts">💗💖💞💘💓💝💘💞💖💗</div>
+
+    <h1>Will You Be My Valentine? 💌</h1>
+
+    <p>
+      My love,<br><br>
+      From the moment you came into my life — even through a screen and miles apart —
+      you became someone who feels like <em>home</em>. 💕 Every message from you makes
+      my heart race, every call makes my day brighter, and every laugh we share reminds
+      me how real this love is. 💖
+    </p>
+
+    <p>
+      You make distance feel small and love feel endless. 💞 You show me care, patience,
+      and affection in ways I never expected, and I’m so grateful for you. 💘 Even when
+      we can’t be together physically, you’re always with me — right here in my heart. 💓
+    </p>
+
+    <p>
+      So today, I’m asking with all the love I have… 💝<br><br>
+      <strong>Will you be my Valentine?</strong> 💌💘
+    </p>
+
+    <div class="buttons">
+      <button class="yes" onclick="yesClicked()">Yes 💖</button>
+      <button class="no" onclick="noClicked()">No 💔</button>
+    </div>
+
+    <div id="response" class="response"></div>
+
+    <div class="signature">
+      Forever yours,<br>
+      Noah 💕💘💞
+    </div>
+
+    <div class="hearts">💗💖💞💘💓💝💘💞💖💗</div>
+  </div>
+
+  <script>
+    function yesClicked() {
+      document.getElementById("response").innerHTML =
+        "YAYYY 💖💖💖 You just made my heart the happiest ever 😭💘 I’m so lucky to have you 💞💞💞";
+    }
+
+    function noClicked() {
+      document.getElementById("response").innerHTML =
+        "Are you sure? 🥺💔 My heart says try again… 💕💞";
+    }
+  </script>
+</body>
+</html>
